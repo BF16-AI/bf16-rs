@@ -49,11 +49,20 @@ pub const MODEL_GLM_53: &str = "zai-org/glm-5.3-uncensored";
 /// Vision-capable 1M-context flash model.
 pub const MODEL_GLM_53_FLASH: &str = "zai-org/glm-5.3-flash-uncensored";
 
-/// Low-cost 1M-context flash + vision model.
+/// DeepSeek V4.1 Flash 1214 1M-context flash + vision model.
 pub const MODEL_DEEPSEEK_V41_FLASH: &str = "deepseek/deepseek-v4.1-flash-uncensored";
+
+/// Explicit 1214 versioned alias for DeepSeek V4.1 Flash.
+pub const MODEL_DEEPSEEK_V41_FLASH_1214: &str = "deepseek/deepseek-v4.1-flash-1214-uncensored";
 
 /// High-throughput 1M-context flash + vision model.
 pub const MODEL_DEEPSEEK_V41_FLASH_FAST: &str = "deepseek/deepseek-v4.1-flash-uncensored-fast";
+
+/// Dedicated 1M-context DeepSeek V4.1 Flash 1017 EXL3 2.5bpw build.
+pub const MODEL_DEEPSEEK_V41_FLASH_1017_EXL3: &str = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw";
+
+/// Low-cost 1M-context Qwen4 35B-A3B MoE + vision model.
+pub const MODEL_QWEN4_35B: &str = "qwen/qwen4-35b-a3b-uncensored";
 
 /// 2.8T-parameter 1M-context reasoning & vision flagship.
 pub const MODEL_KIMI_K31_PRO: &str = "moonshotai/kimi-k3.1-pro-uncensored";
