@@ -55,11 +55,15 @@ pub const MODEL_DEEPSEEK_V41_FLASH: &str = "deepseek/deepseek-v4.1-flash-uncenso
 /// Explicit 1214 versioned alias for DeepSeek V4.1 Flash.
 pub const MODEL_DEEPSEEK_V41_FLASH_1214: &str = "deepseek/deepseek-v4.1-flash-1214-uncensored";
 
-/// High-throughput 1M-context flash + vision model.
+/// High-throughput 1M-context DeepSeek V4.1 Flash 1214 Fast (~200+ tok/s) + vision model.
 pub const MODEL_DEEPSEEK_V41_FLASH_FAST: &str = "deepseek/deepseek-v4.1-flash-uncensored-fast";
 
-/// Dedicated 1M-context DeepSeek V4.1 Flash 1017 EXL3 2.5bpw build.
-pub const MODEL_DEEPSEEK_V41_FLASH_1017_EXL3: &str = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw";
+/// Explicit alias for DeepSeek V4.1 Flash 1214 Fast.
+pub const MODEL_DEEPSEEK_V41_FLASH_1214_FAST: &str = "deepseek/deepseek-v4.1-flash-1214-uncensored-fast";
+
+/// Deprecated legacy alias seamlessly routed to DeepSeek V4.1 Flash 1214.
+#[deprecated(note = "Retired SKU; seamlessly routed to MODEL_DEEPSEEK_V41_FLASH (1214).")]
+pub const MODEL_DEEPSEEK_V41_FLASH_1017_EXL3: &str = "deepseek/deepseek-v4.1-flash-uncensored";
 
 /// Low-cost 1M-context Qwen4 35B-A3B MoE + vision model.
 pub const MODEL_QWEN4_35B: &str = "qwen/qwen4-35b-a3b-uncensored";
