@@ -1,6 +1,6 @@
 [package]
 name = "bf16"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 license = "MIT"
 description = "Official Rust SDK for bf16.ai — uncensored 1M-context LLM inference API with prompt caching and strict Zero Data Retention."
