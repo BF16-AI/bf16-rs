@@ -49,6 +49,9 @@ pub const MODEL_GLM_53: &str = "zai-org/glm-5.3-uncensored";
 /// Vision-capable 1M-context flash model.
 pub const MODEL_GLM_53_FLASH: &str = "zai-org/glm-5.3-flash-uncensored";
 
+/// GLM-5.4 with 1M context, text and image input. Slower output than `MODEL_GLM_53`.
+pub const MODEL_GLM_54: &str = "zai-org/glm-5.4-uncensored";
+
 /// DeepSeek V4.1 Flash 1214 1M-context flash + vision model.
 pub const MODEL_DEEPSEEK_V41_FLASH: &str = "deepseek/deepseek-v4.1-flash-uncensored";
 
@@ -232,7 +235,7 @@ impl Client {
     /// Fetches the public model catalog from `GET /v1/models` (no API key required).
     pub fn list_models(&self) -> Result<ModelsResponse, Error> {
         let mut req = ureq::get(&format!("{}/models", self.base_url))
-            .set("User-Agent", "bf16-rs/0.1.0");
+            .set("User-Agent", "bf16-rs/0.1.2");
         if !self.api_key.is_empty() {
             req = req.set("Authorization", &format!("Bearer {}", self.api_key));
         }
@@ -249,7 +252,7 @@ impl Client {
         let resp = map_ureq(
             ureq::get(&format!("{}/me", self.base_url))
                 .set("Authorization", &format!("Bearer {}", self.api_key))
-                .set("User-Agent", "bf16-rs/0.1.0")
+                .set("User-Agent", "bf16-rs/0.1.2")
                 .call(),
         )?;
         resp.into_json::<AccountInfo>()
@@ -267,7 +270,7 @@ impl Client {
         let resp = map_ureq(
             ureq::post(&format!("{}/chat/completions", self.base_url))
                 .set("Authorization", &format!("Bearer {}", self.api_key))
-                .set("User-Agent", "bf16-rs/0.1.0")
+                .set("User-Agent", "bf16-rs/0.1.2")
                 .send_json(payload),
         )?;
         resp.into_json::<ChatCompletionResponse>()
