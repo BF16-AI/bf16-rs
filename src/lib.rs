@@ -29,7 +29,7 @@
 //! }
 //! ```
 //!
-//! - Website & Console (`$0.20` starter credit): <https://bf16.ai>
+//! - Website & Console (`$0.20` in trial credit for eligible new accounts): <https://bf16.ai>
 //! - API Reference: <https://bf16.ai/docs>
 //! - Live Model Catalog: <https://bf16.ai/models>
 //! - Open-Source Inference Grants (`$50` API credits): <https://bf16.ai/open-source>

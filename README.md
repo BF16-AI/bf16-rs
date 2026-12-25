@@ -40,7 +40,7 @@ fn main() -> Result<(), bf16::Error> {
 
 ## Links
 
-- Website & Console (`$0.20` starter credit): [https://bf16.ai](https://bf16.ai)
+- Website & Console (`$0.20` in trial credit for eligible new accounts): [https://bf16.ai](https://bf16.ai)
 - API Docs: [https://bf16.ai/docs](https://bf16.ai/docs)
 - Live Model Catalog & Pricing: [https://bf16.ai/models](https://bf16.ai/models)
 - Coding Agent Cost Calculator: [https://bf16.ai/tools/cost-calculator](https://bf16.ai/tools/cost-calculator)
